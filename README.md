@@ -37,7 +37,7 @@ Um serviço de encurtamento de URLs robusto construído com **Spring Boot**, ofe
 ---
 
 ## 📁 Estrutura do Projeto
-
+```
 .
 ├── src/
 │   ├── main/
@@ -53,8 +53,7 @@ Um serviço de encurtamento de URLs robusto construído com **Spring Boot**, ofe
 │   │       └── application.properties
 ├── pom.xml
 └── README.md
-
----
+```
 
 ## ⚙️ Configuração e Instalação
 
